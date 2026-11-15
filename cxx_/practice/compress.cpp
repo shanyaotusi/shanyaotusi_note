@@ -34,7 +34,7 @@ typedef std::vector<bTreeNode *> huffmanTree;
 // 根据最优二叉树/哈夫曼树，生成编码表
 class HuffmaCode
 {
-      public:
+public:
 	HuffmaCode()
 	{
 		codeTable.resize(MAX_SYMBOLS);
@@ -124,10 +124,10 @@ class HuffmaCode
 		}
 	}
 
-      protected:
+protected:
 	std::vector<std::string> codeTable;
 
-      private:
+private:
 	huffmanTree hfmTree;
 
 	void freeFromNode(bTreeNode *root)
@@ -142,7 +142,7 @@ class HuffmaCode
 
 class Compress : public HuffmaCode
 {
-      public:
+public:
 	Compress()
 	{
 		wl.clear();
@@ -180,7 +180,7 @@ class Compress : public HuffmaCode
 		}
 	}
 
-      private:
+private:
 	weightList wl;
 
 	void generateWeightList(const std::string &srcFile)
