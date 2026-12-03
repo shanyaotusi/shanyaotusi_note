@@ -1,0 +1,108 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[╭─](bold #fef5ed)\
+$os\
+[](fg:#fef5ed)\
+[](fg:#161616 bg:#516beb)\
+$directory\
+[](fg:#516beb)\
+$git_branch\
+$git_status\
+\n[╰─](bold #fef5ed)\
+$character"""
+
+right_format = """
+[](fg:#646464)\
+$time\
+[ ](fg:#646464)\
+"""
+
+[os]
+style = "bg:#fef5ed fg:#090c0c"
+format = "[ $symbol ]($style)"
+disabled = false
+
+[os.symbols]
+Windows = "󰍲"
+Ubuntu = "󰕈"
+SUSE = ""
+Raspbian = "󰐿"
+Mint = "󰣭"
+Macos = "󰀵"
+Manjaro = ""
+Linux = "󰌽"
+Gentoo = "󰣨"
+Fedora = "󰣛"
+Alpine = ""
+Amazon = ""
+Android = ""
+AOSC = ""
+Arch = "󰣇"
+Artix = "󰣇"
+EndeavourOS = ""
+CentOS = ""
+Debian = "󰣚"
+Redhat = "󱄛"
+RedHatEnterprise = "󱄛"
+Pop = ""
+
+[username]
+show_always = true
+format = "[ $user](bg:#516beb fg:#fef5ed)"
+
+[hostname]
+ssh_only = false
+format = "[$hostname ](bg:#516beb fg:#fef5ed)"
+
+
+[directory]
+style = "fg:#fef5ed bg:#516beb"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:#fef5ed"
+format = '[[](fg:#161616 bg:#fef5ed)[ $symbol $branch](fg:#363636 bg:#fef5ed)]($style)'
+
+[git_status]
+format = '[($all_status$ahead_behind) ](fg:#363636 bg:#fef5ed)[](fg:#fef5ed)'
+
+[nodejs]
+symbol = ""
+style = "bg:#212736"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#212736"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:#212736"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[php]
+symbol = ""
+style = "bg:#212736"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[time]
+disabled = false
+time_format = "%R" # Hour:Minute Format
+style = "bg:#646464"
+format = '[[  $time ](fg:#fef5ed bg:#646464)]($style)'
+
+[character]
+disabled = false
+success_symbol = '[](bold fg:#fef5ed)'
+error_symbol = '[](bold fg:#cc54ed)'
