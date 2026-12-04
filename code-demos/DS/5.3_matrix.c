@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 #define Elemtype int
 #define MAX_LEN 100
@@ -106,7 +107,8 @@ TSMat fast_transpose_TSMat(TSMat m) {
 	//计算cpos数组
 	int *cpos;
 	if(!(cpos = (int*)calloc(m->col+1, sizeof(int)))) exit(-1);
-	for(int i = 2,cpos[1] = 1;i <= m->col;++i) {
+	cpos[1] = 1;
+	for(int i = 2; i <= m->col;++i) {
 		cpos[i] = cpos[i-1] + num[i-1];
 	}
 	//转置矩阵

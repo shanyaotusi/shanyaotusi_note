@@ -96,7 +96,7 @@ int main()
     // printf("\n");
     // printUint16Bits((short)i);
     // printf("\n");
-	float f = 123456789;
+	float f = 123456789.0;
 	double d = f;
     printFloatBits(f);
     printf("\n");

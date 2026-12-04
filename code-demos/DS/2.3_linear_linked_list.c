@@ -6,9 +6,9 @@
 * 链表的头节点一般不存储数据，数据元素从头节点的下一个节点开始计算
 * 为了方便在链表尾部插入，可以多设置一个尾节点指针
 */
-#include <stdio.h>
+// #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
+// #include <string.h>
 
 #define MAX_LEN 100
 #define Elemtype char
